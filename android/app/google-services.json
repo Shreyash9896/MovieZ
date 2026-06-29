@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "774763536912",
+    "project_id": "moviez-4e7c2",
+    "storage_bucket": "moviez-4e7c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774763536912:android:113b323f9194532c812095",
+        "android_client_info": {
+          "package_name": "com.example.movie_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv1elnLdZXAkfJtnl7F6yo6CB0C6oziuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
